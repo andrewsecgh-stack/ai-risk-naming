@@ -8,6 +8,13 @@ Versioning is informal while the framework is a working draft.
 
 ## [Unreleased]
 
+### Open for review
+- **The Secondhand Executive** primary OWASP mapping: LLM09 (the harm — decisions on lossy output)
+  versus LLM06 (the mechanism — delegated authority to read, summarize and reply). Left provisional
+  pending contributor input.
+
+## [0.4] — full catalog entries and the origin/trigger split
+
 ### Added — full entries for previously sketched personas
 - Seven catalog personas were developed from one-line catalog rows into full worked entries meeting
   the `entry-template.md` bar: **The Oversharer**, **The Copy-Paste Contractor**, **The Poisoned
@@ -60,11 +67,6 @@ Versioning is informal while the framework is a working draft.
   **The Runaway Agent** (Builder + automated agent, N + none — previously Automated agent, N).
 - **The Over-Permissioned Assistant** deliberately stays single-scored: its trigger is whatever
   happens to hit the over-grant, not a defined part of the scenario.
-
-### Open for review
-- **The Secondhand Executive** primary OWASP mapping: LLM09 (the harm — decisions on lossy output)
-  versus LLM06 (the mechanism — delegated authority to read, summarize and reply). Left provisional
-  pending contributor input.
 
 ## [0.3] — insider trilogy and the null intent case
 
