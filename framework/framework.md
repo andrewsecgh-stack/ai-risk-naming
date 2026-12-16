@@ -1,4 +1,4 @@
-# The Human AI-Risk Framework — working draft v0.2
+# The Human AI-Risk Framework — working draft v0.4
 
 A plain-language layer on top of the OWASP LLM Top 10 (2025). OWASP names the *risk* — the
 mechanism inside the system. This framework names the *scenario* and the *conditions*: who trips
